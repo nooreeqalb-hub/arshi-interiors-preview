@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arshi Khan — Interior Designer</title>
+<meta name="description" content="Arshi Khan, professional interior designer. Residential interiors, retail and showroom design, modular kitchens and 3D visualisation.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Arshi Khan — Interior Designer">
+<meta property="og:description" content="Residential and commercial interiors, from first layout to final 3D render.">
+<meta property="og:image" content="images/kitchen.jpg">
+<meta name="theme-color" content="#1c1a17">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231e1b18'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23c8a97a' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#1c1a17;
+    --ink-soft:#4a453e;
+    --ivory:#f7f3ec;
+    --sand:#e9e0d2;
+    --gold:#a8814a;
+    --gold-soft:#c8a97a;
+    --line:rgba(28,26,23,.12);
+    --max:1140px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--ivory);
+    color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%;height:auto}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15;margin:0}
+  a{color:inherit}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 22px}
+  .eyebrow{
+    font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--gold);margin:0 0 14px;font-weight:600;
+  }
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:20;
+    background:rgba(247,243,236,.92);
+    backdrop-filter:saturate(140%) blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;max-width:var(--max);margin:0 auto}
+  .brand{font-family:Georgia,serif;font-size:1.12rem;letter-spacing:.02em;text-decoration:none}
+  .brand span{color:var(--gold)}
+  nav.top{display:flex;gap:22px;flex-wrap:wrap}
+  nav.top a{
+    text-decoration:none;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--ink-soft);padding:4px 0;border-bottom:1px solid transparent;
+  }
+  nav.top a:hover,nav.top a:focus-visible{color:var(--ink);border-bottom-color:var(--gold)}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;color:#fff;isolation:isolate;
+    min-height:min(76vh,640px);
+    display:flex;align-items:flex-end;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;z-index:-2;
+    background:url("images/kitchen.jpg") center 55%/cover no-repeat;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:linear-gradient(180deg,rgba(18,16,14,.55) 0%,rgba(18,16,14,.25) 40%,rgba(18,16,14,.82) 100%);
+  }
+  .hero-inner{padding:clamp(56px,9vw,96px) 0 clamp(40px,6vw,64px);max-width:760px}
+  .hero .eyebrow{color:var(--gold-soft)}
+  .hero h1{font-size:clamp(2.6rem,7vw,4.6rem);letter-spacing:-.01em}
+  .hero p.lede{
+    font-size:clamp(1rem,2.1vw,1.22rem);max-width:34ch;
+    color:#f0e9df;margin:16px 0 0;
+  }
+  .hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{
+    display:inline-block;text-decoration:none;padding:13px 24px;border-radius:999px;
+    font-size:.86rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;
+    border:1px solid transparent;transition:transform .15s ease,background .15s ease,color .15s ease;
+  }
+  .btn.solid{background:var(--gold);color:#fff}
+  .btn.solid:hover,.btn.solid:focus-visible{background:#8f6c3a}
+  .btn.ghost{border-color:rgba(255,255,255,.55);color:#fff}
+  .btn.ghost:hover,.btn.ghost:focus-visible{background:rgba(255,255,255,.14)}
+  .btn:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(56px,8vw,96px) 0}
+  section.alt{background:#fffdf9;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .head{max-width:620px;margin-bottom:clamp(28px,4vw,48px)}
+  .head h2{font-size:clamp(1.7rem,3.6vw,2.5rem)}
+  .head p{color:var(--ink-soft);margin:12px 0 0}
+
+  /* services */
+  .services{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .service{background:var(--ivory);padding:26px 24px 30px}
+  .service .num{font-family:Georgia,serif;color:var(--gold-soft);font-size:.95rem;letter-spacing:.1em}
+  .service h3{font-size:1.16rem;margin:10px 0 8px}
+  .service p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+  /* work */
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  figure.shot{margin:0;position:relative;overflow:hidden;border-radius:12px;background:var(--sand)}
+  figure.shot img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+  figure.shot.wide{grid-column:span 2}
+  figure.shot.wide img{aspect-ratio:16/9}
+  figure.shot:hover img{transform:scale(1.03)}
+  figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:26px 16px 12px;
+    font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:#fff;
+    background:linear-gradient(180deg,transparent,rgba(18,16,14,.78));
+  }
+
+  /* about */
+  .about{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,64px);align-items:center}
+  .about p{color:var(--ink-soft);margin:0 0 14px}
+  blockquote{
+    margin:0;padding:26px 26px 26px 28px;border-left:3px solid var(--gold);
+    background:#fffdf9;border-radius:0 12px 12px 0;font-family:Georgia,serif;
+    font-size:1.14rem;line-height:1.5;color:var(--ink);
+  }
+  blockquote footer{margin-top:14px;font-family:system-ui,sans-serif;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+
+  /* contact */
+  .contact{background:var(--ink);color:#f4efe6}
+  .contact .eyebrow{color:var(--gold-soft)}
+  .contact h2{font-size:clamp(1.8rem,4vw,2.6rem);max-width:16ch}
+  .contact p{color:#cfc7ba;max-width:46ch;margin:14px 0 26px}
+  .contact .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .contact .btn.ghost{border-color:rgba(244,239,230,.5)}
+
+  /* footer */
+  footer.site{padding:26px 0;background:#151311;color:#a99f92;font-size:.82rem}
+  footer.site .row{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:center}
+  footer.site a{color:#d9cfc0;text-decoration:none;border-bottom:1px solid rgba(217,207,192,.35)}
+  .preview-note{margin:0}
+
+  /* responsive */
+  @media (max-width:900px){
+    .services{grid-template-columns:repeat(2,1fr)}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .about{grid-template-columns:1fr}
+  }
+  @media (max-width:600px){
+    body{font-size:16px}
+    .bar{flex-wrap:wrap;gap:8px;padding:12px 18px}
+    nav.top{gap:14px}
+    nav.top a{font-size:.72rem;letter-spacing:.1em}
+    .services{grid-template-columns:1fr}
+    .gallery{grid-template-columns:1fr}
+    figure.shot.wide{grid-column:span 1}
+    figure.shot img,figure.shot.wide img{aspect-ratio:4/3}
+    .hero{min-height:0}
+    .hero-inner{padding:64px 0 40px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    figure.shot img{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="#top">Arshi Khan <span>·</span> Interior Designer</a>
+    <nav class="top" aria-label="Sections">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-inner">
+        <p class="eyebrow">Interior design · 3D visualisation</p>
+        <h1>Spaces built around<br>the language of your home.</h1>
+        <p class="lede">Arshi Khan, professional interior designer — residential and commercial interiors, from first layout to the final render.</p>
+        <div class="cta">
+          <a class="btn solid" href="#work">See the work</a>
+          <a class="btn ghost" href="https://www.instagram.com/arshikhan1520/" rel="noopener">Message on Instagram</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Services</p>
+        <h2>Design, drawings and renders</h2>
+        <p>Work drawn from the studio's published portfolio of homes, boutiques and showrooms.</p>
+      </div>
+      <div class="services">
+        <div class="service">
+          <div class="num">01</div>
+          <h3>Residential interiors</h3>
+          <p>Bedrooms, living areas and kitchens planned around how you actually live in them.</p>
+        </div>
+        <div class="service">
+          <div class="num">02</div>
+          <h3>Retail &amp; showrooms</h3>
+          <p>Boutiques, jewellery showrooms and storefronts laid out so products read clearly.</p>
+        </div>
+        <div class="service">
+          <div class="num">03</div>
+          <h3>Modular kitchens</h3>
+          <p>Practical layouts with storage, task lighting and finishes that hold up to daily use.</p>
+        </div>
+        <div class="service">
+          <div class="num">04</div>
+          <h3>3D visualisation</h3>
+          <p>Photo-real renders that show the space — materials, lighting and detail — before work starts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="alt">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Selected work</p>
+        <h2>Interiors and renders</h2>
+        <p>A small selection from the studio's Instagram portfolio.</p>
+      </div>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="images/hero-showroom.jpg" alt="Jewellery showroom interior with fluted gold panels, marble walls, chandeliers and two white armchairs facing a display counter." loading="lazy">
+          <figcaption>Jewellery showroom</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/boutique.jpg" alt="Boutique clothing store interior with gowns on display, patterned carpet and a ceiling of hanging bulbs." loading="lazy">
+          <figcaption>Boutique retail</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/bedroom-mint.jpg" alt="Bedroom render in mint and cream with a fluted headboard wall, pendant lights and a framed print." loading="lazy">
+          <figcaption>Bedroom</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/bedroom-classic.jpg" alt="Classic bedroom render with marble wall panels, brass wall lights, a framed mural and a tan bed." loading="lazy">
+          <figcaption>Classic bedroom</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/feature-wall.jpg" alt="Decorative feature wall render with a layered mountain silhouette lit from behind and a patterned bird mural above." loading="lazy">
+          <figcaption>Feature wall</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/cafe.jpg" alt="Cafe interior render with dark timber walls, brass wall lights and a gold lattice screen behind a curved counter." loading="lazy">
+          <figcaption>Cafe interior</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <p class="eyebrow">About</p>
+        <h2 style="font-size:clamp(1.7rem,3.6vw,2.4rem);margin-bottom:16px">Arshi Khan</h2>
+        <p>Arshi Khan is a professional interior designer with a portfolio spanning homes and commercial spaces: bedrooms and modular kitchens, boutiques and jewellery showrooms, cafés and storefronts.</p>
+        <p>She works across a range of styles and takes each project from the first layout drawing through to detailed 3D renders, so clients can see materials, lighting and proportion before anything is built.</p>
+      </div>
+      <blockquote>
+        “We are adept at working with a variety of innovative styles, and we also understand the language of every home.”
+        <footer>From the studio's Instagram bio</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h2>Let's talk about your space.</h2>
+      <p>Message the studio on Instagram for enquiries, site visits and project quotes.</p>
+      <div class="cta">
+        <a class="btn solid" href="https://www.instagram.com/arshikhan1520/" rel="noopener">@arshikhan1520 on Instagram</a>
+        <a class="btn ghost" href="https://www.threads.com/@arshikhan1520" rel="noopener">Threads</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap row">
+    <p class="preview-note">Preview by Noor-e-Qalb · <a href="mailto:nooreeqalb@gmail.com">nooreeqalb@gmail.com</a></p>
+    <p class="preview-note">One-page preview built from the studio's public Instagram portfolio. Photography © Arshi Khan.</p>
+  </div>
+</footer>
+
+</body>
+</html>
